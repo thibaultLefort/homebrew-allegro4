@@ -2,7 +2,7 @@ class Allegro4 < Formula
   desc "Allegro 4 game library patched for macOS Apple Silicon (arm64)"
   homepage "https://github.com/thibaultLefort/allegro4.5"
   url "https://github.com/thibaultLefort/allegro4.5/archive/refs/tags/v4.4.3.1.tar.gz"
-  sha256 "REPLACE_WITH_ACTUAL_SHA256"
+  sha256 "15538183cdf910b21d4d8caa02c4c5591c88eb623d0d282d1e76e33478484516"
   license "Zlib"  # Allegro 4's license
   depends_on "cmake" => :build
   depends_on :macos
