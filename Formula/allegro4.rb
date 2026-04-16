@@ -42,6 +42,11 @@ class Allegro4 < Formula
     lib.install_symlink "liballeg.4.4.dylib" => "liballeg.dylib"
     lib.install builddir/"lib/liballeg-main.a" if (builddir/"lib/liballeg-main.a").exist?
     include.install Dir[srcdir/"include/*"]
+    (builddir/"include").glob("**/*.h").each do |h|
+      dest = include/h.relative_path_from(builddir/"include")
+      dest.dirname.mkpath
+      cp h, dest
+    end
     if (builddir/"allegro-config").exist?
       bin.install builddir/"allegro-config"
     end
